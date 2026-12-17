@@ -1,0 +1,170 @@
+{
+  "channels": [
+    {
+      "displayName": "翡翠台",
+      "enabled": true,
+      "excludeNameIncludes": [
+        "华丽",
+        "北美"
+      ],
+      "group": "精选频道",
+      "key": "翡翠台",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/翡翠台.png",
+      "matchNames": [
+        "翡翠台"
+      ],
+      "queries": [
+        "翡翠台"
+      ]
+    },
+    {
+      "displayName": "无线新闻",
+      "enabled": true,
+      "group": "精选频道",
+      "key": "无线新闻",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/无线新闻台.png",
+      "matchNames": [
+        "无线新闻"
+      ],
+      "queries": [
+        "无线新闻"
+      ]
+    },
+    {
+      "displayName": "TVBPlus",
+      "enabled": true,
+      "group": "精选频道",
+      "key": "TVB PLUS",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBPlus.png",
+      "matchNames": [
+        "TVB PLUS",
+        "TVBPlus"
+      ],
+      "queries": [
+        "TVB PLUS"
+      ]
+    },
+    {
+      "displayName": "VIUTV",
+      "enabled": true,
+      "excludeNameIncludes": [
+        "6",
+        "SIX"
+      ],
+      "group": "精选频道",
+      "key": "VIU",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/viutv.png",
+      "matchNames": [
+        "VIU",
+        "VIUTV"
+      ],
+      "queries": [
+        "VIU"
+      ]
+    },
+    {
+      "displayName": "广东体育",
+      "enabled": true,
+      "group": "精选频道",
+      "key": "广东体育",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/广东体育.png",
+      "matchNames": [
+        "广东体育"
+      ],
+      "queries": [
+        "广东体育"
+      ]
+    },
+    {
+      "displayName": "CCTV5",
+      "enabled": true,
+      "group": "央视",
+      "key": "CCTV5",
+      "logo": "https://logo.catvod.com/CCTV5.png",
+      "matchNames": [
+        "CCTV5"
+      ],
+      "queries": [
+        "CCTV5"
+      ]
+    },
+    {
+      "displayName": "CCTV5+",
+      "enabled": true,
+      "group": "央视",
+      "key": "CCTV5+",
+      "logo": "https://logo.catvod.com/CCTV5+.png",
+      "matchNames": [
+        "CCTV5+",
+        "CCTV5 Plus"
+      ],
+      "queries": [
+        "CCTV5+"
+      ]
+    }
+  ],
+  "csv": {
+    "path": "data.csv"
+  },
+  "dailyMaxQueries": 20,
+  "daysLimit": 30,
+  "delaySeconds": {
+    "max": 20,
+    "min": 8
+  },
+  "json": {
+    "path": "data/streams.json"
+  },
+  "maxPerKeyword": 20,
+  "playlist": {
+    "defaultGroup": "精选频道",
+    "epgUrl": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+    "ffmpegPath": "ffmpeg",
+    "ffprobePath": "ffprobe",
+    "maxCountPerChannel": 6,
+    "maxProbePerChannel": 0,
+    "path": "tvo.m3u",
+    "probeTimeoutMs": 20000,
+    "stabilityCheck": {
+      "deepDurationSeconds": 60,
+      "deepMaxCandidatesPerChannel": 10,
+      "durationSeconds": 30,
+      "enabled": false,
+      "minFrames": 240,
+      "minMediaSeconds": 18,
+      "minSpeed": 0.55,
+      "rejectUnstable": false,
+      "targetMinPerChannel": 1,
+      "timeoutMs": 50000
+    },
+    "visualCheck": {
+      "enabled": false,
+      "height": 36,
+      "maxMeanAbsDiff": 35,
+      "sampleSeconds": [
+        0
+      ],
+      "templates": [],
+      "timeoutMs": 15000,
+      "width": 64
+    }
+  },
+  "preferredUrlIncludes": [
+    "jdshipin.com"
+  ],
+  "site": {
+    "limitMarkers": [
+      "查询过于频繁",
+      "是时候休息一会了",
+      "也好让我们也歇一歇",
+      "您正在进行过于频繁的查询",
+      "Too many requests",
+      "Just a moment",
+      "Not a Robot",
+      "reCAPTCHA",
+      "Cloudflare"
+    ],
+    "name": "tonkiang",
+    "url": "https://tonkiang.us"
+  }
+}
