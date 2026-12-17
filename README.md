@@ -25,3 +25,11 @@ Muse 云端每日 06:10 自动采集 tonkiang.us（浏览器采集，可过人�
 
 - 2026-10 之前：GitHub Actions 直接采集，因长期过不了 tonkiang.us 的人机验证而废弃（相关文件已清理）。
 - 2026-10-20 起：改由 Muse 云端浏览器采集 + 自动筛选，data.csv 即最终结果。
+
+## Skill（自己跑采集）
+
+想自己复刻这套采集流程，看 [`SKILL.md`](SKILL.md)（给 agent 照做的操作手册）和
+`scripts/` 下的脚本：本机 Chrome CDP 采集 → 合并去重/黑名单过滤 → ffprobe 验证选源 → 生成 m3u。
+配置示例在 `config/channels.example.json`，黑名单格式见 `config/blocked_urls.txt`。
+
+注意：云端验证通过不代表你自己的网络能播，本地实测后把播不了的源加进黑名单。
