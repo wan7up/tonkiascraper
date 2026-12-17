@@ -1,0 +1,24 @@
+# 本地配置与凭据（不要提交）
+config/channels.json
+config/*.local.json
+*.local.json
+.env
+*.env
+
+# 运行产物与本地数据
+data/
+runs/
+tvo.m3u
+data.csv
+*.log
+
+# 浏览器临时 profile
+runs/chrome-profile*/
+
+# 依赖与缓存
+node_modules/
+npm-debug.log*
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
